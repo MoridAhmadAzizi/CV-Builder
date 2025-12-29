@@ -1,0 +1,670 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    cursor: default;
+
+}
+
+body {
+    height: auto;
+}
+
+header {
+    height: 12vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: rgba(244, 241, 241, 0.402);
+    border-bottom: 1px solid rgb(211, 205, 205);
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 120px;
+    height: 70px;
+}
+
+.links {
+    display: flex;
+    width: 200px;
+    justify-content: space-around;
+    align-items: center;
+    gap: .5rem;
+}
+
+.links a {
+    position: relative;
+    font-size: 1.1rem;
+    color: #000000;
+    text-decoration: none;
+    transition: color 0.2s ease-in-out;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.links a:hover {
+    color: rgb(52, 52, 255);
+}
+
+.links a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 2px;
+    background-color: rgb(52, 52, 255);
+    border-radius: 5px;
+    transform: scaleX(0);
+    transition: 0.3s ease-in-out;
+}
+
+.links a:hover::after {
+    transform: scaleX(1);
+}
+
+.links h4
+{
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+.button {
+    min-width: 100px;
+    max-width: 500px;
+    height: 2rem;
+    padding: 1rem;
+    background-color: rgb(52, 52, 255);
+    font-weight: 600;
+    border-radius: .4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color .3s ease;
+    color: white;
+    cursor: pointer;
+}
+
+.button:hover {
+    color: black;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+}
+
+.about {
+    display: flex;
+    height: 80vh;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+}
+
+.info-part {
+
+    width: 50%;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.info-img {
+    width: 50%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.info-img>img {
+    width: 100%;
+}
+
+.mato {
+    display: flex;
+    flex-direction: column;
+    font-size: 3.8rem;
+    line-height: 4.3rem;
+}
+
+.info {
+    font-size: 1.1rem;
+}
+
+
+.moreinfo {
+    display: flex;
+    height: 75vh;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+}
+
+.moreinfo-part {
+
+    width: 100%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.information {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    width: 100%;
+    height: 30%;
+}
+
+.test {
+    display: flex;
+}
+
+.information h3 {
+    font-size: 1.6rem;
+}
+
+.information p {
+    font-size: 1rem;
+}
+
+.more-img {
+    width: 100%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.more-img>img {
+    width: 100%;
+}
+
+
+.cards {
+    background-color: rgba(244, 241, 241, 0.377);
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.about-cards {
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+
+}
+
+.cards>h3 {
+    font-size: 1.7rem;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1.4rem;
+    padding-left: 7rem;
+    padding-right: 7rem;
+}
+
+.card {
+    display: flex;
+    padding: 1rem;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    gap: .6rem;
+    background-color: rgba(226, 226, 226, 0.274);
+    border-radius: 1rem;
+    transition: transform .3s ease, box-shadow .3s ease;
+    cursor: default;
+}
+
+.card i {
+    font-size: 2rem;
+}
+
+.card h2 {
+    font-size: 1.2rem;
+}
+
+.card p {
+    font-size: .9rem;
+    line-height: 1.3rem;
+}
+
+.card:hover {
+    transform: translateY(-14px);
+    box-shadow: 0px 10px 10px 1px rgb(223, 222, 222);
+}
+
+.fa-shield-halved {
+    color: rgb(86, 255, 86);
+}
+
+.fa-file-pdf {
+    color: rgba(255, 0, 0, 0.801);
+}
+
+.fa-file-alt {
+    color: rgb(53, 53, 230);
+}
+
+.opinons {
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+    background-color: rgba(244, 241, 241, 0.377);
+
+}
+
+.opinons h3 {
+    font-size: 1.7rem;
+}
+
+.opinon-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1.4rem;
+    padding-left: 7rem;
+    padding-right: 7rem;
+}
+
+.opinon {
+    display: flex;
+    padding: 1.6rem;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    text-align: left;
+    gap: .6rem;
+    background-color: rgba(226, 226, 226, 0.274);
+    border-radius: 1rem;
+    transition: transform .3s ease, box-shadow .3s ease;
+
+}
+
+.opinon:hover {
+    transform: translateY(-14px);
+    box-shadow: 0px 10px 10px 1px rgb(223, 222, 222);
+}
+
+
+.opinon p {
+    font-size: .95rem;
+    text-align: justify;
+    line-height: 1.2rem;
+}
+
+.break {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    font-size: .9rem;
+}
+
+.image-container {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: red;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+}
+
+.comments {
+    display: flex;
+    flex-direction: column;
+}
+
+.build-part {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 32vh;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: #e6f3fe;
+}
+
+.build-part>h3 {
+    font-size: 2rem;
+    color: black;
+}
+
+footer {
+    display: flex;
+    background-color: rgba(245, 245, 245, 0.322);
+    height: 25vh;
+}
+
+.helplink {
+    display: flex;
+    width: 65%;
+    justify-content: center;
+    align-items: center;
+}
+
+.buttom-links {
+
+    width: 100%;
+    padding: 10px;
+    text-align: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.buttons-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: .3rem;
+}
+
+.buttom-links .buttons-container>.links>h4 {
+    cursor: pointer;
+}
+
+.buttom-links .buttons-container>.links>h4:hover {
+    color: rgb(56, 56, 214);
+}
+
+.logo-footer {
+    display: flex;
+    width: 20%;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    align-items: center;
+    padding-left: 2rem;
+}
+
+.logo-footer>img {
+    width: 130px;
+    ;
+}
+
+.media {
+    display: flex;
+    flex-direction: column;
+    width: 190px;
+    text-align: center;
+    font-size: .9rem;
+    font-weight: 500;
+}
+
+.optional-buttons {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    height: 100%;
+    width: 25%;
+    padding-right: 2rem;
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: .7rem;
+
+}
+
+.about-container {
+    display: flex;
+    flex-direction: column;
+    height: 15rem;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.about-content {
+    width: 900px;
+    display: flex;
+    gap: 1rem;
+    height: 80%;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-content>h3 {
+    font-size: 3rem;
+    color: rgb(45, 43, 43);
+}
+
+.about-content>p {
+    color: rgb(23, 23, 23);
+    font-size: 1.3rem;
+}
+
+.about-content button {
+    border-radius: .7rem;
+    height: 2.5rem;
+    min-width: 7rem;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: .4rem;
+    background-color: rgb(79, 79, 255);
+    color: white;
+    border: 1px solid rgb(228, 225, 225);
+    cursor: pointer;
+    transition: .3s all;
+}
+
+.about-content button:hover {
+    box-shadow: 0px 0px 8px rgb(215, 215, 215);
+    background-color: rgba(79, 79, 255, 0.829);
+}
+
+.about-info {
+    display: flex;
+    height: 25rem;
+    margin-top: 4rem;
+    margin-bottom: 3rem;
+}
+
+.about-info-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 4rem;
+    width: 100%;
+}
+
+.about-info-content>h3 {
+    font-size: 2rem;
+}
+
+.about-info-content>p {
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+    font-weight: 400;
+}
+
+.about-info-content>div>button {
+    border-radius: .7rem;
+    height: 2.5rem;
+    width: 9rem;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: rgb(79, 79, 255);
+    color: white;
+    border: 1px solid rgb(228, 225, 225);
+    cursor: pointer;
+    transition: .3s all;
+
+}
+
+.about-info-content>div>button:hover {
+    box-shadow: 0px 0px 8px rgb(215, 215, 215);
+    background-color: rgba(79, 79, 255, 0.829);
+}
+
+.about-info-image {
+    display: flex;
+    width: 100%;
+    justify-content: end;
+    align-items: center;
+}
+
+.about-info-image>img {
+    width: 80%;
+}
+
+.projects {
+    height: auto;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    gap: 1.3rem;
+}
+
+.project-card {
+    background-color: rgba(245, 243, 243, 0.779);
+    padding: 1rem;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border-radius: 1rem;
+    transition: .3s all;
+}
+
+
+.project-image {
+    height: 12rem;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.project-image>img {
+    height: 100%;
+    width: 100%;
+}
+
+.project-content {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.project-content>h2 {
+    font-size: 1.5rem;
+}
+
+.project-content>p {
+    font-size: .9rem;
+}
+
+.project-content>button {
+    padding: .4rem;
+    background-color: blue;
+    border-radius: .3rem;
+    font-size: 1rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: .3s all;
+    color: white;
+}
+
+.project-content>button:hover {
+    background-color: rgb(103, 103, 255);
+    box-shadow: 0px 0px 3px rgb(196, 196, 196);
+
+}
+
+.cv {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cv-container {
+    width: 21cm;
+    height: 30cm;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 2rem;
+}
+
+.button-container h4
+{
+    font-size: 1.5rem;
+}
+
+.button-container>button {
+    font-size: 1rem;
+    font-weight: 700;
+    border: 1px solid rgb(219, 218, 218);
+    height: 100%;
+    width: 15rem;
+    border-radius: .5rem;
+    background-color: rgb(69, 69, 243);
+    color: white;
+    cursor: pointer;
+    transition: .3s all;
+}
+
+.button-container>button:hover {
+    background-color: rgba(69, 69, 243, 0.831);
+    box-shadow: 0px 0px 5px rgb(225, 223, 223);
+}

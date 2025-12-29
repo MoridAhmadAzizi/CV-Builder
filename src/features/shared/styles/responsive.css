@@ -1,0 +1,88 @@
+@media (max-width: 768px) {
+
+    header
+    {
+        width: 100vw;
+        display: flex;
+        flex-direction: column;
+    }
+    .links>a {
+        font-size: .9rem;
+    }
+
+    .about {
+        display: flex;
+        flex-direction: column-reverse;
+        width: 100vw;
+        height: 100vh;
+    }
+
+    .info-part {
+        width: 100vw;
+        text-align: left;
+    }
+
+    .info-img {
+        width: 100vw;
+    }
+
+    .cards {
+        width: 100vw;
+        text-align: center;
+        height: auto;
+    }
+
+    .card-container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card {
+        width: 90vw;
+    }
+
+    .moreinfo {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+
+    .opinons
+    {
+        display: flex;
+        height: auto;
+    }
+
+    .opinon-container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .opinon
+    {
+        width: 100vw;
+    }
+
+    .build-part
+    {
+        text-align: center;
+    }
+
+    footer
+    {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100vw;
+        gap: 1rem;
+    }
+    .optional-buttons{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        height: auto;
+        width: 100vw;
+    }
+}

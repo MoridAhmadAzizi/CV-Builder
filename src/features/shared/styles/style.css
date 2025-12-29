@@ -1,0 +1,602 @@
+/* استایل کلی */
+.layout {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    font-family: "Vazirmatn", sans-serif;
+    border-bottom: 1px solid rgb(211, 205, 205);
+}
+
+/* نوار کناری */
+.sidebar {
+    background-color: #f4f5f773;
+    color: #fff;
+    width: 15%;
+    transition: width .5s ease;
+    position: relative;
+    overflow: hidden;
+    border-right: 1px solid rgb(211, 205, 205);
+}
+
+.sidebar.collapsed {
+    width: 55px;
+}
+
+/* دکمه باز و بسته */
+.toggle-btn {
+    position: absolute;
+    top: 20px;
+    right: 8px;
+    background-color: rgba(16, 127, 255, 0.735);
+    color: white;
+    border: none;
+    font-size: 20px;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.toggle-btn:hover {
+    transform: scale(1.1);
+}
+
+/* آیتم‌های منو */
+.menu {
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 7px;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 10px;
+    font-size: .9rem;
+    border-radius: 10px;
+    cursor: pointer;
+    color: rgb(64, 62, 62);
+    transition: background 0.4s, transform 0.2s;
+}
+
+.menu-item i {
+    font-size: 1.1rem;
+}
+
+.menu-item:hover {
+    background-color: rgba(16, 127, 255, 0.735);
+    color: #ffffff;
+}
+
+/* بخش اصلی */
+.main-content {
+    flex: 1;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+
+.edit-content {
+    flex: 1;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1rem;
+}
+
+.home-card {
+    background-color: #fff;
+    width: 18rem;
+    height: 13rem;
+    border-radius: 1rem;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 2px dashed rgb(151, 151, 151);
+    transition: border .3s ease, box-shadow .3s ease;
+    cursor: pointer;
+}
+
+.home-build {
+    background-color: #fff;
+    width: 18rem;
+    height: 13rem;
+    border-radius: 1rem;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 2px dashed rgb(151, 151, 151);
+}
+
+.home-card:hover {
+    border: 2px dashed rgb(210, 205, 205);
+    box-shadow: 0px 0px 10px rgb(233, 233, 233);
+}
+
+.home-build:hover
+{
+    border: 2px dashed rgb(210, 205, 205);
+    box-shadow: 0px 0px 10px rgb(233, 233, 233);
+
+}
+
+.home-items {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    gap: .6rem;
+}
+
+.home-items i {
+    font-size: 3rem;
+    color: rgb(210, 205, 205);
+}
+
+.home-items h2 {
+    color: rgb(91, 91, 91);
+    font-size: 1.2rem;
+}
+
+.home-items h3 {
+    font-size: 1.1rem;
+    color: rgb(93, 93, 93);
+}
+
+.home-items p {
+    font-size: .8rem;
+}
+
+.home-btn {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .4rem;
+}
+
+.home-btn .edit-btn {
+    background-color: blue;
+    border: none;
+    padding: .3rem;
+    display: flex;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.home-btn .edit-btn:hover {
+    background-color: rgba(60, 60, 255, 0.956);
+    box-shadow: 0px 0px 3px rgb(201, 199, 199);
+}
+
+
+.home-btn .delete-btn {
+    background-color: red;
+    border: none;
+    padding: .3rem;
+    display: flex;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: .3 all;
+}
+
+.home-btn .delete-btn:hover {
+    background-color: rgba(255, 60, 60, 0.956);
+    box-shadow: 0px 0px 3px rgb(201, 199, 199);
+}
+
+.statue {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.statue h3 {
+    font-size: 1.3rem;
+}
+
+.fieldset-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+details {
+    min-height: 5rem;
+    border-radius: .9rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 1rem;
+    color: rgb(61, 57, 57);
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 0px 3px rgb(215, 214, 214);
+}
+
+details>summary {
+    font-size: 1.3rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.one-clo {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: .6rem;
+}
+
+
+
+.design input,
+textarea {
+    padding: .6rem;
+    border: none;
+    border-radius: .5rem;
+    box-shadow: 0px 0px 3px rgb(193, 191, 191);
+    transition: box-shadow .3s ease;
+
+}
+
+.design textarea::placeholder {
+    font-size: .9rem;
+}
+
+
+.one-clo>h3 {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.two-clo {
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: .4fr 1fr .4fr 1fr;
+    gap: .8rem;
+    align-items: center;
+
+}
+
+.two-clo label {
+    font-size: .9rem;
+    margin-left: .5rem;
+    font-weight: 500;
+}
+
+.action-buttons {
+    height: 8vh;
+    width: 100%;
+    display: flex;
+    gap: .5rem;
+    border-top: 2px solid rgb(216, 216, 216);
+    padding-top: .5rem;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.action-buttons button {
+    border-radius: .8rem;
+    cursor: pointer;
+    height: 100%;
+    width: 25%;
+    font-size: .9rem;
+    font-weight: 500;
+    border: 1px solid rgba(220, 219, 219, 0.783);
+}
+
+.export-btn {
+    background-color: rgb(255, 255, 255);
+    color: black;
+    box-shadow: 0px 0px 2px rgb(219, 216, 216);
+    transition: background-color .2s ease;
+}
+
+.export-btn:hover {
+    
+    background-color: rgb(249, 246, 246);
+}
+
+
+.save-btn {
+    color: white;
+    box-shadow: 0px 0px 2px rgb(255, 255, 255);
+    background-color: rgb(84, 84, 237);
+    transition: background-color .2s ease;
+
+}
+
+.save-btn:hover
+{
+    background-color: rgb(85, 85, 255);
+}
+
+
+.skill-part {
+    width: 100%;
+    padding: .5rem;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(221, 216, 216);
+    border-radius: .5rem;
+    margin-bottom: .5rem;
+    margin-top: 1rem;
+    gap: .5rem;
+}
+
+.skill-inputs {
+    display: flex;
+    width: 100%;
+    gap: .3rem;
+}
+
+.skill-inputs>input {
+    padding: .6rem;
+    border: none;
+    border-radius: .5rem;
+    box-shadow: 0px 0px 3px rgb(227, 226, 226);
+    width: 100%;
+}
+
+.skill-button {
+    display: flex;
+    gap: .5rem;
+}
+
+.skill-button>button {
+    padding: .3rem;
+    border-radius: .3rem;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+    transition: .2s;
+}
+
+.submit {
+    background-color: rgb(41, 220, 41);
+}
+
+.danger {
+    background-color: rgb(255, 109, 109);
+
+}
+
+
+.submit:hover {
+    box-shadow: 0px 0px 2px rgb(215, 212, 212);
+    background-color: rgba(41, 220, 41, 0.724);
+}
+
+.danger:hover {
+    background-color: rgba(255, 109, 109, 0.822);
+    box-shadow: 0px 0px 2px rgb(215, 212, 212);
+}
+
+.add-btn {
+    padding: .5rem;
+    border-radius: .3rem;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+    min-width: 100px;
+    transition: .2s;
+    background-color: rgb(103, 103, 255);
+    margin-top: .5rem;
+
+}
+
+.add-btn:hover {
+    box-shadow: 0px 0px 3px rgb(206, 204, 204);
+    background-color: rgba(45, 45, 242, 0.779);
+}
+
+.experiense-inputs {
+    width: 100%;
+    padding: .5rem;
+    display: flex;
+    flex-direction: column;
+    border-radius: .5rem;
+    margin-bottom: .5rem;
+    margin-top: 1rem;
+    gap: .5rem;
+}
+
+.experiense-inputs>input {
+    padding: .6rem;
+    border: none;
+    border-radius: .5rem;
+    box-shadow: 0px 0px 3px rgb(227, 226, 226);
+    width: 100%;
+}
+
+.Education-inputs {
+    width: 100%;
+    padding: .5rem;
+    display: flex;
+    flex-direction: column;
+    border-radius: .5rem;
+    margin-bottom: .5rem;
+    margin-top: 1rem;
+    gap: .5rem;
+}
+
+.Education-inputs>input {
+    padding: .6rem;
+    border: none;
+    border-radius: .5rem;
+    box-shadow: 0px 0px 3px rgb(227, 226, 226);
+    width: 100%;
+}
+
+.customization-inputs {
+    width: 100%;
+    border-radius: .5rem;
+    margin-bottom: .5rem;
+    gap: .5rem;
+}
+
+.customization-inputs>fieldset {
+    padding: .5rem;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(221, 216, 216);
+    border-radius: .5rem;
+    margin-bottom: .5rem;
+    margin-top: 1rem;
+}
+
+.input-container {
+    width: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: .4rem;
+}
+
+.input-container>label {
+    margin-right: .4rem;
+}
+
+.input-container>input[type="number"],
+.input-container>input input[type="text"] {
+    margin-right: .4rem;
+    width: 45px;
+    padding: .3rem;
+    border: none;
+    border-radius: .5rem;
+    box-shadow: 0px 0px 3px rgb(227, 226, 226);
+}
+
+.input-container>input[type="color"] {
+    height: 24px;
+    padding: .01rem;
+    margin-right: .4rem;
+    width: 45px;
+    border: none;
+    box-shadow: 0px 0px 3px rgb(227, 226, 226);
+}
+
+
+.input-container>input[type="radio"] {
+    margin-right: .4rem;
+}
+
+.templates-content {
+    display: flex;
+    flex: 1;
+    width: 80%;
+    align-items: center;
+    flex-direction: column;
+    padding: 1rem;
+    margin-left: 2rem;
+
+}
+
+.templates-container {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.content {
+    display: flex;
+    padding: 2rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+}
+
+.content>h3 {
+    font-size: 2rem;
+}
+
+.content p {
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.templates {
+    border-top: 1px solid rgb(221, 216, 216);
+    display: flex;
+    padding-top: 2rem;
+    height: auto;
+    width: 95%;
+    gap: 1rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.template {
+    background-color: rgba(252, 251, 251, 0.61);
+    padding: .9rem;
+    border-radius: .7rem;
+    border: 1px solid rgb(222, 209, 209);
+    transition: .3s all;
+    display: flex;
+    flex-direction: column;
+    gap: .7rem;
+    cursor: pointer;
+}
+
+.template:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 0px 5px rgb(197, 195, 195);
+}
+
+.template>p {
+    font-size: .9rem;
+}
+
+.template-image {
+    padding: .3rem;
+    box-shadow: 0px 0px 3px rgb(215, 208, 208);
+    border-radius: .7rem;
+    height: 280px;
+}
+
+.template-image>img {
+    width: 100%;
+    height: 100%;
+}
+
+.fa-toolbox,
+.fa-shapes,
+.fa-rocket {
+    color: rgb(144, 144, 255);
+}
+
+.resume-selector
+{
+    background-color: rgb(255, 255, 255);
+    padding: .4rem;
+    font-size: .9rem;
+    border-radius: .3rem;
+    font-weight: 600;
+}
